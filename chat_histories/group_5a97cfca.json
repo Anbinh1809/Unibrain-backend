@@ -1,0 +1,30 @@
+[
+  {
+    "role": "user",
+    "text": "xin chào",
+    "sources": []
+  },
+  {
+    "role": "bot",
+    "text": "Xin chào!\n\nĐể trả lời câu hỏi của bạn, tôi cần biết thông tin cụ thể về câu hỏi. Tuy nhiên, dựa trên tài liệu đã được cung cấp, tôi có thể giúp bạn với một số vấn đề liên quan đến Java và React.\n\nNếu bạn muốn hỏi về cài đặt JDK và Netbean mới nhất (Bài 1), việc tạo và quản lý ứng dụng Java (Bài 2), sử dụng nhập/xuất trong Java (không rõ cụ thể là bài nào), hoặc các vấn đề khác liên quan đến Java, tôi sẵn sàng giúp đỡ.\n\nNếu câu hỏi của bạn liên quan đến React, như lập trình trang web với React cho Modern Web Development, tạo một trang cá nhân dựa trên thiết kế Figma, sử dụng React + CSS (Tailwind) và các kỹ năng khác liên quan đến React, tôi cũng có thể hỗ trợ.\n\nVui lòng cung cấp thêm thông tin về câu hỏi của bạn để tôi có thể trả lời cụ thể hơn.",
+    "sources": [
+      "Lab 1.docx",
+      "React for Modern Web Development - Lesson 5.pptx",
+      "React for Modern Web Development - Lesson 1.pptx"
+    ]
+  },
+  {
+    "role": "user",
+    "text": "bạn có biết ronaldo là ai không",
+    "sources": []
+  },
+  {
+    "role": "bot",
+    "text": "Tôi xin lỗi vì tài liệu bạn cung cấp không liên quan đến chủ đề Java mà liên quan đến ReactJS và lập trình web. Tuy nhiên, tôi sẽ cố gắng trả lời câu hỏi của bạn dựa trên kiến thức về Java.\n\nCâu hỏi: Bạn có biết Ronaldo là ai không?\n\nTrả lời: Tôi không thể tìm thấy thông tin về một người tên Ronaldo trong tài liệu bạn cung cấp. Nếu bạn muốn hỏi về chủ đề khác liên quan đến Java, tôi sẽ sẵn sàng giúp đỡ.",
+    "sources": [
+      "Lab 1.docx",
+      "React for Modern Web Development - Lesson 1.pptx",
+      "React for Modern Web Development - Lesson 2.pptx"
+    ]
+  }
+]

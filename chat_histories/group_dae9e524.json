@@ -1,0 +1,16 @@
+[
+  {
+    "role": "user",
+    "text": "an ngu",
+    "sources": []
+  },
+  {
+    "role": "bot",
+    "text": "Câu hỏi không rõ ràng, nhưng tôi sẽ cố gắng trả lời dựa trên thông tin trong tài liệu tham khảo.\n\nBạn có muốn hỏi về một chủ đề cụ thể nào đó không? Ví dụ như cài đặt JDK và Netbean, viết chương trình nhập họ tên và năm sinh, tính chu vi và diện tích hình tròn,...",
+    "sources": [
+      "Lab 1.docx",
+      "React for Modern Web Development - Lesson 4.pptx",
+      "React for Modern Web Development - Lesson 2.pptx"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "role": "user",
+    "text": "xin chào người đẹp nha",
+    "sources": []
+  },
+  {
+    "role": "bot",
+    "text": "Xin chào! Tôi là Uni-Brain, trợ lý AI thông minh. Tôi sẵn sàng giúp đỡ bạn với bất kỳ câu hỏi nào.\n\nTuy nhiên, tôi không thấy có câu hỏi cụ thể trong tài liệu tham khảo mà bạn cung cấp. Bạn có muốn hỏi về một chủ đề cụ thể liên quan đến Java, lập trình hoặc React không?",
+    "sources": [
+      "Lab 1.docx",
+      "React for Modern Web Development - Lesson 5.pptx",
+      "React for Modern Web Development - Lesson 4.pptx"
+    ]
+  },
+  {
+    "role": "user",
+    "text": "vy có xinh gái ko",
+    "sources": []
+  },
+  {
+    "role": "bot",
+    "text": "Tôi không thể trả lời được câu hỏi này vì nó không liên quan đến nội dung tài liệu tham khảo. Tuy nhiên, tôi có thể giúp bạn trả lời một số câu hỏi khác liên quan đến lập trình Java hoặc ReactJS dựa trên tài liệu tham khảo đã cung cấp. Hãy cho tôi biết nếu bạn cần hỗ trợ với một câu hỏi cụ thể!",
+    "sources": [
+      "Lab 1.docx",
+      "React for Modern Web Development - Lesson 5.pptx",
+      "React for Modern Web Development - Lesson 1.pptx"
+    ]
+  }
+]

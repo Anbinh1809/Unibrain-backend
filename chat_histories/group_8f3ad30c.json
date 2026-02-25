@@ -1,0 +1,15 @@
+[
+  {
+    "role": "user",
+    "text": "Ronaldo cr7 là ai",
+    "sources": []
+  },
+  {
+    "role": "bot",
+    "text": "Câu hỏi này không liên quan đến tài liệu tham khảo được cung cấp, vì vậy tôi sẽ tự động sử dụng kiến thức của mình để trả lời.\n\nRonaldo CR7 là một cầu thủ bóng đá chuyên nghiệp người Bồ Đào Nha. Ông được biết đến với kỹ năng chuyền bóng và ghi bàn xuất sắc. Ronaldo đã chơi cho nhiều câu lạc bộ lớn như Manchester United, Real Madrid và Juventus, và cũng từng đại diện cho đội tuyển quốc gia Bồ Đào Nha.",
+    "sources": [
+      "Lab 1.docx",
+      "React for Modern Web Development - Lesson 1.pptx"
+    ]
+  }
+]

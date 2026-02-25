@@ -1,12 +1,13 @@
 fastapi
 uvicorn
+pydantic
+python-multipart
 langchain
 langchain-community
 langchain-chroma
-langchain-ollama
+langchain-google-genai
 chromadb
 fastembed
 pypdf
 python-docx
-python-pptx
-python-multipart
+unstructured

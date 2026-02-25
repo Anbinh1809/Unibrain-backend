@@ -1,7 +1,12 @@
+fastapi
+uvicorn
 langchain
 langchain-community
 langchain-chroma
+langchain-ollama
 chromadb
 fastembed
 pypdf
-ollama
+python-docx
+python-pptx
+python-multipart
